@@ -1,0 +1,17 @@
+﻿.vs
+Build
+Library
+UserSettings
+Zenject-Editor.csproj
+.vsconfig
+HiddenRoom.Game.csproj
+HiddenRoom.sln
+UniTask.Addressables.csproj
+UniTask.csproj
+UniTask.DOTween.csproj
+UniTask.Editor.csproj
+UniTask.Linq.csproj
+UniTask.TextMeshPro.csproj
+Zenject.csproj
+obj
+Logs
